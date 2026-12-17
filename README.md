@@ -1,16 +1,14 @@
-## Hi there 👋
+## Olá, eu sou o Kauan
 
-<!--
-**Aguiar7x/Aguiar7x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Moro em São Paulo e começo Ciência de Dados em 2027. Hoje construo aplicações web com Next.js, TypeScript e Supabase, e estudo dados, IA e automação.
 
-Here are some ideas to get you started:
+### Projeto principal
+**FitHist**: app de treino para alunos de academia, com painel para personal trainers. Next.js 15, TypeScript, Supabase (login e Postgres com RLS), Vercel e Mercado Pago. O código é privado e o site está em https://fit-hist.vercel.app
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Estudos
+- **Em busca da cidade perdida:** aventura interativa em HTML, CSS e JavaScript
+- **Flashcards:** cartões de estudo separados por matéria
+- **AluraBooks e Guiminamflix:** páginas dos cursos de HTML e CSS da Alura
+
+### Ferramentas
+Next.js · TypeScript · JavaScript · HTML · CSS · Supabase · PostgreSQL · Vercel
